@@ -352,6 +352,122 @@ export const slides = [
     }
   },
   {
+    id: 'pricing',
+    component: () => (
+      <div className="w-full h-full p-12 md:p-24 flex flex-col bg-zinc-950 items-center justify-center">
+        <motion.div variants={containerVariants} initial="hidden" animate="show" className="w-full max-w-7xl">
+          <motion.div variants={itemVariants} className="text-center mb-16">
+            <h2 className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">07 / Business Model</h2>
+            <h3 className="text-5xl font-bold tracking-tight">Subscription Tiers.</h3>
+          </motion.div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {/* Flex Tier */}
+            <motion.div variants={itemVariants} className="bg-zinc-900/50 border border-zinc-800 rounded-3xl p-8 flex flex-col relative overflow-hidden group hover:border-amber-500/30 transition-colors">
+              <h4 className="text-2xl font-bold text-white mb-2">Flex</h4>
+              <p className="text-zinc-400 text-sm mb-6 h-10">For part-time or weekend drivers.</p>
+              <div className="mb-8">
+                <span className="text-5xl font-bold text-white">€75</span>
+                <span className="text-zinc-500">/mo</span>
+              </div>
+              <ul className="space-y-4 mb-8 flex-1">
+                <li className="flex items-start gap-3 text-zinc-300">
+                  <CheckCircle2 className="w-5 h-5 text-amber-500 shrink-0" />
+                  <span>Up to 50 rides/month</span>
+                </li>
+                <li className="flex items-start gap-3 text-zinc-300">
+                  <CheckCircle2 className="w-5 h-5 text-amber-500 shrink-0" />
+                  <span>0% Commission</span>
+                </li>
+              </ul>
+            </motion.div>
+
+            {/* Standard Tier */}
+            <motion.div variants={itemVariants} className="bg-amber-500/10 border border-amber-500/50 rounded-3xl p-8 flex flex-col relative overflow-hidden group transform lg:-translate-y-4 shadow-2xl shadow-amber-500/10">
+              <div className="absolute top-0 left-0 w-full h-1 bg-amber-500" />
+              <div className="absolute top-4 right-4 bg-amber-500 text-zinc-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Most Popular</div>
+              <h4 className="text-2xl font-bold text-amber-400 mb-2">Standard</h4>
+              <p className="text-zinc-400 text-sm mb-6 h-10">For full-time professionals.</p>
+              <div className="mb-8">
+                <span className="text-5xl font-bold text-white">€150</span>
+                <span className="text-zinc-500">/mo</span>
+              </div>
+              <ul className="space-y-4 mb-8 flex-1">
+                <li className="flex items-start gap-3 text-zinc-300">
+                  <CheckCircle2 className="w-5 h-5 text-amber-500 shrink-0" />
+                  <span className="font-bold text-white">Unlimited Rides</span>
+                </li>
+                <li className="flex items-start gap-3 text-zinc-300">
+                  <CheckCircle2 className="w-5 h-5 text-amber-500 shrink-0" />
+                  <span>0% Commission</span>
+                </li>
+                <li className="flex items-start gap-3 text-zinc-300">
+                  <CheckCircle2 className="w-5 h-5 text-amber-500 shrink-0" />
+                  <span>Priority Dispatch</span>
+                </li>
+              </ul>
+            </motion.div>
+
+            {/* Premium Tier */}
+            <motion.div variants={itemVariants} className="bg-zinc-900/50 border border-zinc-800 rounded-3xl p-8 flex flex-col relative overflow-hidden group hover:border-amber-500/30 transition-colors">
+              <h4 className="text-2xl font-bold text-white mb-2">Premium</h4>
+              <p className="text-zinc-400 text-sm mb-6 h-10">For luxury & VIP chauffeurs.</p>
+              <div className="mb-8">
+                <span className="text-5xl font-bold text-white">€250</span>
+                <span className="text-zinc-500">/mo</span>
+              </div>
+              <ul className="space-y-4 mb-8 flex-1">
+                <li className="flex items-start gap-3 text-zinc-300">
+                  <CheckCircle2 className="w-5 h-5 text-amber-500 shrink-0" />
+                  <span>Unlimited Rides</span>
+                </li>
+                <li className="flex items-start gap-3 text-zinc-300">
+                  <CheckCircle2 className="w-5 h-5 text-amber-500 shrink-0" />
+                  <span>0% Commission</span>
+                </li>
+                <li className="flex items-start gap-3 text-zinc-300">
+                  <CheckCircle2 className="w-5 h-5 text-amber-500 shrink-0" />
+                  <span>Airport VIP Queue</span>
+                </li>
+                <li className="flex items-start gap-3 text-zinc-300">
+                  <CheckCircle2 className="w-5 h-5 text-amber-500 shrink-0" />
+                  <span>Advanced Analytics</span>
+                </li>
+              </ul>
+            </motion.div>
+
+            {/* Fleet Tier */}
+            <motion.div variants={itemVariants} className="bg-zinc-900/50 border border-zinc-800 rounded-3xl p-8 flex flex-col relative overflow-hidden group hover:border-amber-500/30 transition-colors">
+              <h4 className="text-2xl font-bold text-white mb-2">Fleet</h4>
+              <p className="text-zinc-400 text-sm mb-6 h-10">For companies managing multiple vehicles.</p>
+              <div className="mb-8">
+                <span className="text-5xl font-bold text-white">Custom</span>
+              </div>
+              <ul className="space-y-4 mb-8 flex-1">
+                <li className="flex items-start gap-3 text-zinc-300">
+                  <CheckCircle2 className="w-5 h-5 text-amber-500 shrink-0" />
+                  <span>Unlimited Rides</span>
+                </li>
+                <li className="flex items-start gap-3 text-zinc-300">
+                  <CheckCircle2 className="w-5 h-5 text-amber-500 shrink-0" />
+                  <span>Fleet Management Dashboard</span>
+                </li>
+                <li className="flex items-start gap-3 text-zinc-300">
+                  <CheckCircle2 className="w-5 h-5 text-amber-500 shrink-0" />
+                  <span>Dedicated Account Manager</span>
+                </li>
+                <li className="flex items-start gap-3 text-zinc-300">
+                  <CheckCircle2 className="w-5 h-5 text-amber-500 shrink-0" />
+                  <span>Volume Discounts</span>
+                </li>
+              </ul>
+            </motion.div>
+          </div>
+        </motion.div>
+      </div>
+    )
+  },
+  {
     id: 'financials',
     component: () => {
       const data = [
@@ -365,7 +481,7 @@ export const slides = [
       return (
         <div className="w-full h-full p-12 md:p-24 flex flex-col bg-zinc-950">
           <motion.div variants={containerVariants} initial="hidden" animate="show" className="h-full flex flex-col">
-            <motion.h2 variants={itemVariants} className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">07 / Unit Economics</motion.h2>
+            <motion.h2 variants={itemVariants} className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">08 / Unit Economics</motion.h2>
             <motion.h3 variants={itemVariants} className="text-5xl font-bold tracking-tight mb-12">80% Gross Margin SaaS.</motion.h3>
 
             <div className="flex-1 flex flex-col lg:flex-row gap-16 items-center">
@@ -435,64 +551,79 @@ export const slides = [
     id: 'projections',
     component: () => {
       const data = [
-        { year: 'Year 1', MRR: 0.15, EBITDA: -0.5, DAC: 300 },
-        { year: 'Year 2', MRR: 0.45, EBITDA: -0.2, DAC: 200 },
-        { year: 'Year 3', MRR: 1.05, EBITDA: 0.4, DAC: 120 },
-        { year: 'Year 4', MRR: 1.80, EBITDA: 1.2, DAC: 80 },
-        { year: 'Year 5', MRR: 2.70, EBITDA: 2.1, DAC: 50 },
+        { year: 'Year 1', ARR: 1.2 },
+        { year: 'Year 2', ARR: 5.8 },
+        { year: 'Year 3', ARR: 16.5 },
+        { year: 'Year 4', ARR: 29.0 },
+        { year: 'Year 5', ARR: 45.0 },
       ];
 
       return (
         <div className="w-full h-full p-12 md:p-24 flex flex-col bg-zinc-950">
           <motion.div variants={containerVariants} initial="hidden" animate="show" className="h-full flex flex-col">
-            <motion.h2 variants={itemVariants} className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">08 / Financial Projections</motion.h2>
-            <motion.h3 variants={itemVariants} className="text-5xl font-bold tracking-tight mb-12">Path to Profitability.</motion.h3>
+            <motion.h2 variants={itemVariants} className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">09 / Financial Projections</motion.h2>
+            <motion.h3 variants={itemVariants} className="text-5xl font-bold tracking-tight mb-12">The SaaS Multiplier.</motion.h3>
 
-            <div className="flex-1 flex flex-col lg:flex-row gap-16 items-center">
-              <motion.div variants={itemVariants} className="w-full lg:w-1/3 space-y-6">
-                <div className="bg-zinc-900/50 border border-zinc-800 rounded-2xl p-6">
-                  <h4 className="text-zinc-400 text-sm uppercase tracking-wider mb-1">Year 5 Target MRR</h4>
-                  <p className="text-4xl font-bold text-white">€2.7M</p>
-                  <p className="text-amber-500/80 text-sm mt-2">18,000 Active Drivers</p>
+            <div className="flex-1 flex flex-col lg:flex-row gap-12 items-center">
+              <motion.div variants={itemVariants} className="w-full lg:w-5/12 flex flex-col gap-8">
+                
+                {/* Key Unit Economics Grid */}
+                <div>
+                  <h4 className="text-xl font-bold text-white mb-4">Key Unit Economics</h4>
+                  <div className="grid grid-cols-2 gap-4">
+                    <div className="bg-zinc-900/50 border border-zinc-800 rounded-2xl p-5">
+                      <h5 className="text-zinc-500 text-xs uppercase tracking-wider mb-1">Driver CAC</h5>
+                      <p className="text-2xl font-bold text-white">€150 <span className="text-sm text-emerald-500 font-normal">→ €50</span></p>
+                    </div>
+                    <div className="bg-zinc-900/50 border border-zinc-800 rounded-2xl p-5">
+                      <h5 className="text-zinc-500 text-xs uppercase tracking-wider mb-1">Driver LTV</h5>
+                      <p className="text-2xl font-bold text-white">€1,800</p>
+                    </div>
+                    <div className="bg-zinc-900/50 border border-zinc-800 rounded-2xl p-5">
+                      <h5 className="text-zinc-500 text-xs uppercase tracking-wider mb-1">Gross Margin</h5>
+                      <p className="text-2xl font-bold text-white">85%</p>
+                    </div>
+                    <div className="bg-zinc-900/50 border border-zinc-800 rounded-2xl p-5">
+                      <h5 className="text-zinc-500 text-xs uppercase tracking-wider mb-1">Break-Even</h5>
+                      <p className="text-2xl font-bold text-white">Month 18</p>
+                    </div>
+                  </div>
                 </div>
-                <div className="bg-zinc-900/50 border border-zinc-800 rounded-2xl p-6">
-                  <h4 className="text-zinc-400 text-sm uppercase tracking-wider mb-1">Driver Acquisition Cost (DAC)</h4>
-                  <p className="text-4xl font-bold text-white">€300 <span className="text-xl text-zinc-500">→ €50</span></p>
-                  <p className="text-emerald-500/80 text-sm mt-2">Decreases via network effects</p>
+
+                {/* The SaaS Multiplier */}
+                <div className="bg-amber-500/10 border border-amber-500/30 rounded-2xl p-6">
+                  <h4 className="text-lg font-bold text-amber-400 mb-2">Why This Scales Better</h4>
+                  <p className="text-zinc-300 text-sm leading-relaxed">
+                    Unlike traditional ride-hailing where costs scale linearly with every ride, our infrastructure costs are fixed per driver. As ride volume increases, our margins expand exponentially. We don't pay for ride subsidies; we just provide the software.
+                  </p>
                 </div>
-                <div className="bg-zinc-900/50 border border-zinc-800 rounded-2xl p-6">
-                  <h4 className="text-zinc-400 text-sm uppercase tracking-wider mb-1">Profitability</h4>
-                  <p className="text-4xl font-bold text-white">Year 3</p>
-                  <p className="text-blue-500/80 text-sm mt-2">EBITDA positive at 7,000 drivers</p>
-                </div>
+
               </motion.div>
 
-              <motion.div variants={itemVariants} className="w-full lg:w-2/3 h-[400px]">
-                <ResponsiveContainer width="100%" height="100%">
-                  <AreaChart data={data} margin={{ top: 20, right: 30, left: 20, bottom: 5 }}>
-                    <defs>
-                      <linearGradient id="colorMRR" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="5%" stopColor="#10b981" stopOpacity={0.3}/>
-                        <stop offset="95%" stopColor="#10b981" stopOpacity={0}/>
-                      </linearGradient>
-                      <linearGradient id="colorEBITDA" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="5%" stopColor="#f59e0b" stopOpacity={0.3}/>
-                        <stop offset="95%" stopColor="#f59e0b" stopOpacity={0}/>
-                      </linearGradient>
-                    </defs>
-                    <CartesianGrid strokeDasharray="3 3" stroke="#27272a" vertical={false} />
-                    <XAxis dataKey="year" stroke="#a1a1aa" tick={{fill: '#a1a1aa'}} axisLine={false} tickLine={false} />
-                    <YAxis stroke="#a1a1aa" tick={{fill: '#a1a1aa'}} axisLine={false} tickLine={false} tickFormatter={(value) => `€${value}M`} />
-                    <RechartsTooltip 
-                      cursor={{stroke: '#27272a', strokeWidth: 2}}
-                      contentStyle={{ backgroundColor: '#18181b', border: '1px solid #27272a', borderRadius: '8px', color: '#fff' }}
-                      formatter={(value, name) => [`€${value}M`, name]}
-                    />
-                    <Legend wrapperStyle={{ paddingTop: '20px' }} />
-                    <Area type="monotone" dataKey="MRR" name="Monthly Recurring Revenue" stroke="#10b981" strokeWidth={3} fillOpacity={1} fill="url(#colorMRR)" />
-                    <Area type="monotone" dataKey="EBITDA" name="EBITDA" stroke="#f59e0b" strokeWidth={3} fillOpacity={1} fill="url(#colorEBITDA)" />
-                  </AreaChart>
-                </ResponsiveContainer>
+              {/* Projected ARR Chart */}
+              <motion.div variants={itemVariants} className="w-full lg:w-7/12 h-[450px] flex flex-col">
+                <h4 className="text-xl font-bold text-white mb-6 text-center">Projected Annual Recurring Revenue (ARR)</h4>
+                <div className="flex-1">
+                  <ResponsiveContainer width="100%" height="100%">
+                    <AreaChart data={data} margin={{ top: 20, right: 30, left: 0, bottom: 0 }}>
+                      <defs>
+                        <linearGradient id="colorARR" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="5%" stopColor="#10b981" stopOpacity={0.4}/>
+                          <stop offset="95%" stopColor="#10b981" stopOpacity={0}/>
+                        </linearGradient>
+                      </defs>
+                      <CartesianGrid strokeDasharray="3 3" stroke="#27272a" vertical={false} />
+                      <XAxis dataKey="year" stroke="#a1a1aa" tick={{fill: '#a1a1aa'}} axisLine={false} tickLine={false} />
+                      <YAxis stroke="#a1a1aa" tick={{fill: '#a1a1aa'}} axisLine={false} tickLine={false} tickFormatter={(value) => `€${value}M`} />
+                      <RechartsTooltip 
+                        cursor={{stroke: '#27272a', strokeWidth: 2}}
+                        contentStyle={{ backgroundColor: '#18181b', border: '1px solid #27272a', borderRadius: '8px', color: '#fff' }}
+                        formatter={(value) => [`€${value}M`, 'ARR']}
+                      />
+                      <Area type="monotone" dataKey="ARR" stroke="#10b981" strokeWidth={4} fillOpacity={1} fill="url(#colorARR)" />
+                    </AreaChart>
+                  </ResponsiveContainer>
+                </div>
               </motion.div>
             </div>
           </motion.div>
@@ -506,7 +637,7 @@ export const slides = [
       <div className="w-full h-full p-12 md:p-24 flex flex-col bg-zinc-950 items-center justify-center">
         <motion.div variants={containerVariants} initial="hidden" animate="show" className="w-full max-w-5xl">
           <motion.div variants={itemVariants} className="text-center mb-16">
-            <h2 className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">09 / Foundation</h2>
+            <h2 className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">10 / Foundation</h2>
             <h3 className="text-5xl font-bold tracking-tight">Regulatory & Legal Roadmap.</h3>
           </motion.div>
           
@@ -536,7 +667,7 @@ export const slides = [
       <div className="w-full h-full flex flex-col md:flex-row bg-zinc-950">
         <div className="w-full md:w-1/2 p-12 md:p-24 flex flex-col justify-center">
           <motion.div variants={containerVariants} initial="hidden" animate="show">
-            <motion.h2 variants={itemVariants} className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">10 / Tech Strategy</motion.h2>
+            <motion.h2 variants={itemVariants} className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">11 / Tech Strategy</motion.h2>
             <motion.h3 variants={itemVariants} className="text-5xl font-bold tracking-tight mb-12">The MVP.</motion.h3>
             
             <div className="space-y-10">
@@ -596,7 +727,7 @@ export const slides = [
     component: () => (
       <div className="w-full h-full p-12 md:p-24 flex flex-col bg-zinc-950">
         <motion.div variants={containerVariants} initial="hidden" animate="show" className="h-full flex flex-col">
-          <motion.h2 variants={itemVariants} className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">11 / The Open Source Advantage</motion.h2>
+          <motion.h2 variants={itemVariants} className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">12 / The Open Source Advantage</motion.h2>
           <motion.h3 variants={itemVariants} className="text-5xl font-bold tracking-tight mb-12">Built on Trust & Community.</motion.h3>
           
           <div className="flex-1 grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -652,7 +783,7 @@ export const slides = [
     component: () => (
       <div className="w-full h-full p-12 md:p-24 flex flex-col bg-zinc-950">
         <motion.div variants={containerVariants} initial="hidden" animate="show" className="h-full flex flex-col">
-          <motion.h2 variants={itemVariants} className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">12 / Defensibility & Moat</motion.h2>
+          <motion.h2 variants={itemVariants} className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">13 / Defensibility & Moat</motion.h2>
           <motion.h3 variants={itemVariants} className="text-5xl font-bold tracking-tight mb-12">Execution &gt; Code.</motion.h3>
           
           <div className="flex-1 grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -697,7 +828,7 @@ export const slides = [
     component: () => (
       <div className="w-full h-full p-12 md:p-24 flex flex-col bg-zinc-950 overflow-y-auto">
         <motion.div variants={containerVariants} initial="hidden" animate="show" className="min-h-full flex flex-col">
-          <motion.h2 variants={itemVariants} className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">13 / Technical Roadmap</motion.h2>
+          <motion.h2 variants={itemVariants} className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">14 / Technical Roadmap</motion.h2>
           <motion.h3 variants={itemVariants} className="text-5xl font-bold tracking-tight mb-12">How We Build It.</motion.h3>
           
           <div className="flex-1 grid grid-cols-1 lg:grid-cols-2 gap-12">
@@ -779,7 +910,7 @@ export const slides = [
     component: () => (
       <div className="w-full h-full p-12 md:p-24 flex flex-col bg-zinc-950">
         <motion.div variants={containerVariants} initial="hidden" animate="show" className="h-full flex flex-col">
-          <motion.h2 variants={itemVariants} className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">14 / Go-To-Market</motion.h2>
+          <motion.h2 variants={itemVariants} className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">15 / Go-To-Market</motion.h2>
           <motion.h3 variants={itemVariants} className="text-5xl font-bold tracking-tight mb-16">Rider Acquisition Strategy.</motion.h3>
           
           <div className="flex-1 grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -820,7 +951,7 @@ export const slides = [
       <div className="w-full h-full p-12 md:p-24 flex flex-col bg-zinc-950 justify-center">
         <motion.div variants={containerVariants} initial="hidden" animate="show" className="w-full max-w-6xl mx-auto">
           <motion.div variants={itemVariants} className="text-center mb-20">
-            <h2 className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">15 / Execution</h2>
+            <h2 className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">16 / Execution</h2>
             <h3 className="text-5xl font-bold tracking-tight">The Roadmap (Day 1 - Month 12).</h3>
           </motion.div>
           
@@ -862,7 +993,7 @@ export const slides = [
       return (
         <div className="w-full h-full p-12 md:p-24 flex flex-col bg-zinc-950">
           <motion.div variants={containerVariants} initial="hidden" animate="show" className="h-full flex flex-col">
-            <motion.h2 variants={itemVariants} className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">16 / Ask</motion.h2>
+            <motion.h2 variants={itemVariants} className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-4">17 / Ask</motion.h2>
             <motion.h3 variants={itemVariants} className="text-5xl font-bold tracking-tight mb-12">Seed Funding Request.</motion.h3>
             
             <div className="flex-1 flex flex-col lg:flex-row gap-16 items-center">
@@ -941,7 +1072,7 @@ export const slides = [
           animate="show"
           className="relative z-10 max-w-4xl w-full px-12 text-center"
         >
-          <motion.h2 variants={itemVariants} className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-8">17 / The Vision</motion.h2>
+          <motion.h2 variants={itemVariants} className="text-amber-500 font-mono text-sm tracking-widest uppercase mb-8">18 / The Vision</motion.h2>
           
           <motion.h3 variants={itemVariants} className="text-6xl md:text-8xl font-bold tracking-tighter mb-8 text-white">
             Join the Revolution.
